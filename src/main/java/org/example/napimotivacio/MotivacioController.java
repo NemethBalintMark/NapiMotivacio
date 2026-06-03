@@ -13,9 +13,10 @@ public class MotivacioController implements Initializable {
     public Label quoteLabel;
 
     public void generateQuote() {
+        quoteLabel.setText("Generálás...");
         try {
             Idezet quote = MotivacioService.getRandomTranslatedQuote();
-            quoteLabel.setText(quote.getQuote() + "\n\n" + quote.getAuthor());
+            quoteLabel.setText('"' + quote.getQuote() + '"' + "\n\n" + quote.getAuthor());
         } catch (RuntimeException re) {
             System.err.println(re.getMessage());
         }
