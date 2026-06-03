@@ -9,6 +9,11 @@ public class MotivacioController {
     public Label quoteLabel;
 
     public void generateQuote() {
-        System.out.println("AA");
+        try {
+            Idezet quote = MotivacioService.getRandomTranslatedQuote();
+            quoteLabel.setText(quote.getQuote() + "\n\n" + quote.getAuthor());
+        } catch (RuntimeException re) {
+            System.err.println(re.getMessage());
+        }
     }
 }
