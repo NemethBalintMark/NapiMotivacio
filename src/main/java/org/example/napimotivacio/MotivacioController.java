@@ -1,14 +1,14 @@
 package org.example.napimotivacio;
 
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 
 public class MotivacioController {
     @FXML
-    private Label welcomeText;
+    public Label quoteLabel;
 
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Welcome to JavaFX Application!");
+    public void generateQuote() {
+        System.out.println("AA");
     }
 }
