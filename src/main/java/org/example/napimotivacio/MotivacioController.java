@@ -5,10 +5,9 @@ import javafx.scene.control.Label;
 
 public class MotivacioController {
     @FXML
-    private Label welcomeText;
+    public Label quoteLabel;
 
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Welcome to JavaFX Application!");
+    public void generateQuote() {
+        System.out.println("AA");
     }
 }
