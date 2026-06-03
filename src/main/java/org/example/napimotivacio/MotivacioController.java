@@ -1,10 +1,14 @@
 package org.example.napimotivacio;
 
 import javafx.fxml.FXML;
+import javafx.fxml.Initializable;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 
-public class MotivacioController {
+import java.net.URL;
+import java.util.ResourceBundle;
+
+public class MotivacioController implements Initializable {
     @FXML
     public Label quoteLabel;
 
@@ -15,5 +19,11 @@ public class MotivacioController {
         } catch (RuntimeException re) {
             System.err.println(re.getMessage());
         }
+    }
+
+
+    @Override
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        generateQuote();
     }
 }
