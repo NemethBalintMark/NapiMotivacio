@@ -14,7 +14,7 @@
 
         <VBox alignment="CENTER" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
             <children>
-                <Label fx:id="quoteLabel" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: black;" text="&quot;Idézezet&quot;" textFill="WHITE" />
+                <Label fx:id="quoteLabel" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: white;" text="&quot;Idézezet&quot;" textFill="WHITE" />
 
                 <Button mnemonicParsing="false" onAction="#generateQuote" prefHeight="35.0" prefWidth="250.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-width: 3px; -fx-text-fill: black; -fx-font-size: 14px;" text="Idézet generálás" />
             </children>
