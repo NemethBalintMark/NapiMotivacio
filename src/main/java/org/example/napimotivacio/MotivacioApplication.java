@@ -33,6 +33,8 @@ public class MotivacioApplication extends Application {
 
                 String imagePath = getClass().getResource(images[randomIndex]).toExternalForm();
                 backgroundImageView.setImage(new Image(imagePath));
+                backgroundImageView.fitWidthProperty().bind(pane.widthProperty());
+                backgroundImageView.fitHeightProperty().bind(pane.heightProperty());
             }
         }
 
